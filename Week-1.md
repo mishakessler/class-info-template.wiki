@@ -76,7 +76,7 @@
 |   |  |  |  |
 |  Week 3 |  |  |  |
 |  06/08/20 | Monday | PT | Project Pitches & Approvals |
-|   |  | Project Time |  |
+|   |  | PT | Project Time |
 |   |  |  |  |
 |  06/09/20 | Tuesday | PT |  |
 |   |  | PT |  |
