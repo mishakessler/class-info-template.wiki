@@ -6,10 +6,10 @@
 
 <br>
 
-* [Unit 1](./Unit-1.md)
-* [Unit 2](./Unit-2.md)
-* [Unit 3](./Unit-3.md)
-* [Unit 4](./Unit-4.md)
+* [Unit 1](./Unit-1)
+* [Unit 2](./Unit-2)
+* [Unit 3](./Unit-3)
+* [Unit 4](./Unit-4)
 
 </details>
 
