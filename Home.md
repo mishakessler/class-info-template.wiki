@@ -1,6 +1,8 @@
 # Welcome to the Class Wiki!
 
-<details><summary>DAILY SCHEDULES</summary>
+***
+
+<details><summary>Daily Schedules</summary>
 
 <br>
 
@@ -13,7 +15,7 @@
 
 ***
 
-<details><summary>HOMEWORK</summary>
+<details><summary>Homework</summary>
 
 <br>
 
@@ -24,7 +26,7 @@
 
 ***
 
-<details><summary>PROJECTS</summary>
+<details><summary>Projects</summary>
 
 <br>
 
@@ -38,7 +40,7 @@
 
 ***
 
-<details><summary>RESOURCES</summary>
+<details><summary>Resources</summary>
 
 <br>
 
@@ -77,7 +79,7 @@
 
 ***
 
-<details><summary>CLASSROOM POLICIES</summary>
+<details><summary>GA Policies</summary>
 
 <br>
 
