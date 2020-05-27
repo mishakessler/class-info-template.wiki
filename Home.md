@@ -1,11 +1,13 @@
 # Welcome to the Class Wiki!
 
-<details><summary>CLASSROOM POLICIES</summary>
+<details><summary>DAILY SCHEDULES</summary>
 
 <br>
 
-* [Attendance Policy](https://git.generalassemb.ly/sei-nyc-constellations/class-info/tree/master/policies/attendance.md)
-* [Plagiarism Policy](https://git.generalassemb.ly/sei-nyc-constellations/class-info/tree/master/policies/plagiarism.md)
+* [Unit 1](./Unit1.md)
+* [Unit 2](./Unit2.md)
+* [Unit 3](./Unit3.md)
+* [Unit 4](./Unit4.md)
 
 </details>
 
@@ -71,4 +73,15 @@
 * [Xcode](https://git.generalassemb.ly/sei-nyc-constellations/class-info/blob/master/resources/cheatsheets/Xcode.pdf)
 
 </details>
+</details>
+
+***
+
+<details><summary>CLASSROOM POLICIES</summary>
+
+<br>
+
+* [Attendance Policy](https://git.generalassemb.ly/sei-nyc-constellations/class-info/tree/master/policies/attendance.md)
+* [Plagiarism Policy](https://git.generalassemb.ly/sei-nyc-constellations/class-info/tree/master/policies/plagiarism.md)
+
 </details>
