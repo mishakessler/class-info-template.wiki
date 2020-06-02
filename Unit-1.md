@@ -53,7 +53,7 @@
 |           |           |    PM    | [Document Object Model (DOM) Lesson](https://git.generalassemb.ly/sei-nyc-constellations/js-dom)                         |                    |
 |           |           |    PM    | [DOM Quotes Lab](https://git.generalassemb.ly/sei-nyc-constellations/js-dom-quotes-lab)                                  |                    |
 |           |           |    EE    | [DOM Fast & Furious Exercise](https://git.generalassemb.ly/sei-nyc-constellations/dom-fast-furious)                      |                    |
-|           |           |    EA    | JS Algorithm- Longest Word                                                                                               |                    |
+|           |           |    EA    | [JS Algorithm- Longest Word](https://git.generalassemb.ly/sei-nyc-constellations/js-algos-longest-word)                                                                                            |                    |
 |           |           |          |                                                                                                                          |                    |
 | 06/03/20  | Wednesday |    ME    | Recursion Morning Exercise                                                                                               |                    |
 |           |           |    AM    | JS Events Lesson                                                                                                         |                    |
